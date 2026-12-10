@@ -1,0 +1,6 @@
+{
+  "name": "ShonaBridge",
+  "description": "Shona to English translator with offline dictionary support and speech-to-text.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
